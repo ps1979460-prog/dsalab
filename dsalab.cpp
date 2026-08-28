@@ -1,4 +1,7 @@
+// first program
+// finding largest and second largest element of array without sorting
 #include<iostream>
+
 using namespace std;
 int main(){
 int n;
