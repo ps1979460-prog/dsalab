@@ -118,3 +118,147 @@ int main() {
     }
 return 0;
 }
+//program-6
+//linear search in array
+
+class linearsearch{
+  int a[50];
+  int n;
+  int num;
+
+  public:
+  linearsearch(){
+
+    cout<<"enter size of array:";
+    cin>>n;
+    cout<<"enter elements of sorted array:"<<endl;
+    for(int i=0; i<n; i++){
+      cin>>a[i];
+
+    }
+    num=10;
+  }
+
+void search(){
+  int flag=0;
+  for(int i=0; i<n; i++)
+  {
+    if(a[i]==num){
+      cout<<"element found at index:"<<i<<endl;
+      flag=1;
+      break;
+    }
+  }
+  if(flag==0){
+    cout<<"element not found:"<<endl;
+  }
+}
+};
+int main(){
+  linearsearch obj;
+  obj.search();
+  return 0;
+}
+
+
+
+//problem-7 
+//binary search in array
+class binarysearch{
+  int a[100];
+  int n, num;
+  public:
+ binarysearch(){
+  cout<<"enter the size of array";
+  cin>>n;
+  cout<<"enter elemnt of sorted array";
+  for(int i=0; i<n; i++){
+    cin>>a[i];
+  }
+  cout<<"enter elemnt to search:";
+  cin>>num;
+ }
+
+void  search(){
+  int ll=0;
+  int ul=n-1;
+  int mid;
+  int flag=0;
+  while(ll<=ul){
+    mid=(ll+ul)/2;
+    if(a[mid]==num){
+      flag=1;
+      break;
+    }
+    if(a[mid]<num){
+      ll=mid+1;}
+      else{
+        ul=mid-1;
+      }
+    }
+    if(flag==1){
+      cout<<"element found at index"<<mid<<endl;
+    }
+
+  }
+};
+int main(){
+  binarysearch obj;
+  obj.search();
+  return 0;
+}
+
+
+// problem-8
+// bubble sort
+ class bubblesort{
+     int a[50];
+     int max;
+     public:
+     bubblesort(){
+         cout<<"enter size of array:"<<endl;
+         cin>>max;
+         cout<<"enter element of array"<<endl;
+         for(int i=0; i<max; i++){
+         cin>>a[i];
+         }
+     }
+     void sort(){
+         for(int i=0; i<max-1; i++){
+             for(int j=0; j<(max-1-i); j++){
+                 if(a[j]>a[j+1]){
+                     int t=a[j];
+                     a[j]=a[j+1];
+                     a[j+1]=t;
+                     
+                 }
+             }
+         }
+         cout<<"sorted array will be"<<endl;
+         for(int i=0; i<max; i++){
+             cout<<a[i]<<" ";
+         }
+     }
+ };
+ int main(){
+     bubblesort s;
+     s.sort();
+     return 0;
+ }
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
